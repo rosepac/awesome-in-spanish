@@ -66,6 +66,7 @@
 * [Javascript](https://github.com/DpdC/learn-javascript-spanish#aprendiendo-javascript-en-español---)
 * JQuery
   * [Manual Hispano](http://mundosica.github.io/tutorial_hispano_jQuery/)
+* [meskeIA](https://meskeia.com) - Colección de 86 aplicaciones web educativas gratuitas en español: matemáticas, física, química, idiomas, finanzas, salud y productividad. Sin registro necesario.
 
 ## Bases de Datos
 
